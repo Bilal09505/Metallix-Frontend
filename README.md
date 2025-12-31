@@ -1,59 +1,54 @@
-# MetallixFrontend
+# Metallix Backend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.17.
+Production-ready backend service built with **NestJS** and **TypeScript**, designed with scalability, security, and clean architecture principles.
 
-## Development server
+## Overview
+This backend powers the Metallix platform, providing secure RESTful APIs, authentication, and modular business logic. The system is designed to scale and remain maintainable as features grow.
 
-To start a local development server, run:
+## Architecture Overview
+- Modular NestJS architecture
+- Clear separation of controllers, services, and data access layers
+- RESTful API design
+- Role-based authentication and authorization
+- Centralized error handling and validation
 
-```bash
-ng serve
-```
+## Tech Stack
+- Node.js
+- NestJS
+- TypeScript
+- MongoDB
+- JWT Authentication
+- REST APIs
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Key Features
+- Secure authentication and authorization
+- Modular service-based architecture
+- Scalable API design
+- Input validation and error handling
+- Environment-based configuration
 
-## Code scaffolding
+## Project Structure
+src/
+├── auth/
+├── users/
+├── modules/
+├── common/
+├── config/
+└── main.ts
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
-```bash
-ng generate component component-name
-```
+## Getting Started
+1. Clone the repository  
+2. Install dependencies  
+   ```bash
+   npm install
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Future Improvements
 
-```bash
-ng generate --help
-```
+Microservices extraction
 
-## Building
+Redis caching
 
-To build the project run:
+API documentation with Swagger
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+CI/CD pipeline automation
